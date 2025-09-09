@@ -17,7 +17,7 @@ namespace FifoPlApi.Controllers
             _context = context;
             _fifoPlService = fifoPlService;
         }
-
+        //get all transactions
         [HttpGet]
         public IActionResult GetAll()
         {
